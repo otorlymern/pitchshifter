@@ -1,0 +1,25 @@
+[     152ms] [LOG] Endpoints: Map(2) @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[     153ms] [LOG] Connecting to [ matron ]  ws://norns.local:5555/ @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[     153ms] [LOG] Connecting to [ supercollider ]  ws://norns.local:5556/ @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[     459ms] [ERROR] WebSocket connection to 'ws://norns.local:5555/' failed: Error in connection establishment: net::ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[     473ms] [ERROR] WebSocket connection to 'ws://norns.local:5556/' failed: Error in connection establishment: net::ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    3668ms] [LOG] Connecting to [ matron ]  ws://norns.local:5555/ @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    3972ms] [ERROR] WebSocket connection to 'ws://norns.local:5555/' failed: Error in connection establishment: net::ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    4578ms] [LOG] Connecting to [ matron ]  ws://norns.local:5555/ @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    4883ms] [ERROR] WebSocket connection to 'ws://norns.local:5555/' failed: Error in connection establishment: net::ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    5155ms] [LOG] Connecting to [ matron ]  ws://norns.local:5555/ @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    5380ms] [LOG] Connecting to [ matron ]  ws://norns.local:5555/ @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    5460ms] [ERROR] WebSocket connection to 'ws://norns.local:5555/' failed: Error in connection establishment: net::ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    5690ms] [ERROR] WebSocket connection to 'ws://norns.local:5555/' failed: Error in connection establishment: net::ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    5907ms] [LOG] Connecting to [ matron ]  ws://norns.local:5555/ @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    6216ms] [ERROR] WebSocket connection to 'ws://norns.local:5555/' failed: Error in connection establishment: net::ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    6250ms] [LOG] Connecting to [ matron ]  ws://norns.local:5555/ @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    6467ms] [LOG] Connecting to [ matron ]  ws://norns.local:5555/ @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    6558ms] [ERROR] WebSocket connection to 'ws://norns.local:5555/' failed: Error in connection establishment: net::ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    6627ms] [LOG] Connecting to [ matron ]  ws://norns.local:5555/ @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    6785ms] [ERROR] WebSocket connection to 'ws://norns.local:5555/' failed: Error in connection establishment: net::ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    6979ms] [ERROR] WebSocket connection to 'ws://norns.local:5555/' failed: Error in connection establishment: net::ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    6988ms] [LOG] Connecting to [ matron ]  ws://norns.local:5555/ @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    7171ms] [LOG] Connecting to [ matron ]  ws://norns.local:5555/ @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    7411ms] [ERROR] WebSocket connection to 'ws://norns.local:5555/' failed: Error in connection establishment: net::ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS @ http://norns.local/maiden/static/js/main.08e5e145.js:0
+[    7630ms] [ERROR] WebSocket connection to 'ws://norns.local:5555/' failed: Error in connection establishment: net::ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS @ http://norns.local/maiden/static/js/main.08e5e145.js:0

@@ -2,7 +2,7 @@
 
 A simple monome norns script for live vocal pitch shifting.
 
-It listens to the norns input, writes the signal into a short softcut buffer, and plays it back through two crossfaded read heads. The pitch range is limited to one octave down through one octave up.
+It uses a small SuperCollider `PitchShift` engine for lower-latency voice disguise. The main pitch range is limited to half an octave down through half an octave up.
 
 ## Install
 
@@ -12,12 +12,18 @@ Copy `pitchshifter.lua` to:
 /home/we/dust/code/pitchshifter/pitchshifter.lua
 ```
 
+Copy `lib/Engine_Pitchshifter.sc` to:
+
+```text
+/home/we/dust/code/pitchshifter/lib/Engine_Pitchshifter.sc
+```
+
 Then restart norns or refresh Maiden and select `pitchshifter`.
 
 ## Controls
 
 - `E1`: input gain
-- `E2`: pitch shift, `-12` to `+12` semitones
+- `E2`: pitch shift, `-7` to `+7` semitones
 - `E3`: wet level
 - `K2`: reset pitch to unison
 - `K3`: bypass
@@ -26,4 +32,4 @@ Use a microphone or vocal chain into the norns input. Start with your input gain
 
 ## Notes
 
-This is intentionally simple and vocal-focused. It has the slight delay and texture expected from a short-buffer softcut shifter. For clean direct monitoring while bypassed, press `K3`; in live mode, the dry monitor is muted so the shifted voice is the primary sound.
+This is intentionally simple and vocal-focused. `wet` is a true dry/shifted blend, so lower wet values keep the unshifted mic present while adding the disguised voice.
